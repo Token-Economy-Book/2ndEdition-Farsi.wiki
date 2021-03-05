@@ -10,7 +10,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[درباره کتاب]]
 
-*[[How to Read This Book]]
+*[[چگونگی خواندن این کتاب]]
 
 *[[Aknowledgements]]
 
