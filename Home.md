@@ -8,7 +8,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[Imprint & Licence]]
 
-*[[About the Book]]
+*[[درباره کتاب]]
 
 *[[How to Read This Book]]
 
