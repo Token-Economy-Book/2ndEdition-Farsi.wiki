@@ -27,7 +27,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[Token Security: Cryptography]]
 
-*[[Who Controls The Tokens? User-Centric Identities]]
+*[[چه کسی هویت ها را کنترل می کند؟ هویت های کاربر محور]]
 
 **[[Web3 Applications]]
 
