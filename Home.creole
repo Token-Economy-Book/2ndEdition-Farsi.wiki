@@ -23,7 +23,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[شبکه های توکنیزه شده: وب۳، وب نگهدارنده حالت ها states]]
 
-*[[Keeping Track of the Tokens: Bitcoin, Blockchain, & Other Distributed Ledgers]]
+*[[رهگیری توکن ها: بیتکوین، بلاکچین و دیگر دفترکل های توزیع شده]]
 
 *[[امنیت توکن: رمزنگاری]]
 
