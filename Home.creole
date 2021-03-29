@@ -19,7 +19,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[معرفی]]
 
-**[[بخش ۱:مبانی وب۳]]**
+**[[بخش ۱: مبانی وب۳]]**
 
 *[[states شبکه های توکنیزه شده: وب۳، وب نگهدارنده حالت ها ]]
 
@@ -29,13 +29,13 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[چه کسی هویت ها را کنترل می کند؟ هویت های کاربر محور]]
 
-**[[Web3 Applications]]
+**[[بخش۲: اپلیکیشن های وب۳]]
 
 *[[قراردادهای هوشمند]]**
 
 *[[(ها DAO)اقتصاد سازمانی شبکه های وب۳ و سایر سازمانهای خودگردان غیرمتمرکز ]]
 
-*[[ ها و سایر شبکه های وب3 DAO حاکمیت]]
+*[[ ها و سایر شبکه های وب۳ DAO حاکمیت]]
 
 *[[ Tokens]]
 
