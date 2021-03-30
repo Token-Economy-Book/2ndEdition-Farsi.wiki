@@ -39,9 +39,9 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[ توکن ها]]
 
-**[[ Token Economics & Decentralized Finance]]**
+**[[ اقتصاد توکن امور مالی غیرمتمرکز]]**
 
-*[[ The Future of Money & Decentralized Finance (DeFi)]]
+*[[ (DeFi) آینده پول و امور مالی غیرمتمرکز ]]
 
 *[[ Stable Tokens]]
 
