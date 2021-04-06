@@ -43,7 +43,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[ (DeFi) آینده پول و امور مالی غیرمتمرکز ]]
 
-*[[ Stable Tokens]]
+*[[ توکن های باثبات]]
 
 *[[ Privacy Tokens]]
 
