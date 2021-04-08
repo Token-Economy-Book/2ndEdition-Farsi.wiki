@@ -45,7 +45,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[ توکن های باثبات]]
 
-*[[ Privacy Tokens]]
+*[[ توکن های حریم خصوصی]]
 
 *[[ Trading Tokens, Atomic Swaps & DEX]]
 
