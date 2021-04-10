@@ -47,7 +47,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[ توکن های حریم خصوصی]]
 
-*[[ Trading Tokens, Atomic Swaps & DEX]]
+*[[ DEX معاملات توکن ها، معاوضات اتمی، و صرافی های غیر متمرکز ]]
 
 *[[ Lending Tokens - Decentralized Credit Systems]]
 
