@@ -49,7 +49,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[ DEX معاملات توکن ها، معاوضات اتمی، و صرافی های غیر متمرکز ]]
 
-*[[ وام دادن توکن ها - سیستم های اعتباری غیر متمرکز ]]
+*[[ وام دادن توکن ها ، سیستم های اعتباری غیر متمرکز ]]
 
 *[[ Token Sales:ICOs, ITOs, IEOs, STOs]]
 
