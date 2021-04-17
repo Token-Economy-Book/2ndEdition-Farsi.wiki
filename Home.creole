@@ -51,7 +51,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[ وام دادن توکن ها ، سیستم های اعتباری غیر متمرکز ]]
 
-*[[ Token Sales:ICOs, ITOs, IEOs, STOs]]
+*[[ STO ،IEO ،ITO ،ICO حراج توکن]]
 
 **[[ موارد استفاده توکن]]**
 
