@@ -55,7 +55,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 **[[ موارد استفاده توکن]]**
 
-*[[ Asset Tokens & Fractional Ownership]]
+*[[ توکن های دارایی، مالکیت بخشی]]
 
 *[[ Purpose-Driven Tokens]]
 
