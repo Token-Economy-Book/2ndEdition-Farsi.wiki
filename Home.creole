@@ -2,10 +2,10 @@
 **Licence**: Creative Commons CC-BY-NC-SA | https://creativecommons.org/licenses/by-nc-sa/4.0/ 
 This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format for **noncommercial purposes only**, and only so long as attribution is given to the creator. If you remix, adapt, or build upon the material, **you must license the modified material under identical terms**. For **commercial permissions contact:** hello@token.kitchen//
 
-**Read book in other languages**: https://github.com/Token-Economy-Book/
+**خواندن این کتاب به زبان های دیگر**: https://github.com/Token-Economy-Book/
 
 ----
-**Table of Contents (Farsi)**
+**فهرست محتوا (فارسی)**
 
 *[[Imprint & Licence]]
 
@@ -57,20 +57,20 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[ توکن های دارایی، مالکیت بخشی]]
 
-*[[ Purpose-Driven Tokens]]
+*[[ توکن های هدفمند]]
 
-*[[ Steemit, Hive & Reddit: Tokenized Social Networks]]
+*[[ استیمیت، هایو و ردیت: شبکه های اجتماعی توکن دار]]
 
-*[[ Basic Attention Token: Advertising Reinvented]]
+*[[ توکن توجه اساسی: اختراع دوباره تبلیغات]]
 
-*[[ Token Curated Registries - The New Search?]]
+*[[ ثبت بهبود یافته با توکن - جستجوی جدید؟]]
 
-*[[ How to Design a Token System]]
+*[[ چگونه یک سیستم توکن طراحی کنیم؟]]
 
-**[[Annex]]**
+**[[پیوست]]**
 
-*[[ Origins of Bitcoin & the Web3]]
+*[[ ۳مبدا بیتکوین و وب]]
 
-*[[ Blockchain Scalability Solutions]]
+*[[ راه حل های مقیاس پذیری بلاکچین]]
 
-*[[ Libra & Celo]]
+*[[ لیبرا و سلو]]
