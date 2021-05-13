@@ -7,11 +7,11 @@
  https://blockchainhub.net
 در ژوئن ۲۰۱۹ تحت عنوان "اقتصاد توکن: چگونه بلاکچین و قراردادهای هوشمند اقتصاد را متحول می کنند" منتشر شده و دو اصلاح داشته است.
 <br>
-### مولف: شرمین وشمگیر
+مولف: شرمین وشمگیر
 <br>
-**مترجم: ملیحه مهدوی صفت**
+مترجم: ملیحه مهدوی صفت
 <br>
-> با تشکر از همکاری در ترجمه فصول 9 و10 : مهدی خلیل زاده
+با تشکر از همکاری در ترجمه فصول 9 و10 : مهدی خلیل زاده
 <br>
 BibTeX: @book{voshmgir2020token, title={Token Economy: How the Web3 reinvents the Internet}, author={Voshmgir, Shermin}, year={2020}, publisher={Token Kitchen} }
 
