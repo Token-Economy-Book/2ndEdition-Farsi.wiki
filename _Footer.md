@@ -10,11 +10,13 @@
 مولف: شرمین وشمگیر
 <br>
 مترجم: ملیحه مهدوی صفت
-با تشکر از همکاری : مهدی خلیل زاده
+<br>
+با تشکر از همکاری در ترجمه فصول 9 و10 : مهدی خلیل زاده
 <br>
 BibTeX: @book{voshmgir2020token, title={Token Economy: How the Web3 reinvents the Internet}, author={Voshmgir, Shermin}, year={2020}, publisher={Token Kitchen} }
 
 مجوز: Copyleft 2020, Shermin Voshmgir:[Creative Commons CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+<br>
 این مجوز تنها اجازه توزیع، بازچینش، انطباق، و ساخت بر مبنای این محتوا را در هر شکل و با هر وسیله ای، تنها برای استفاده های غیرتجاری و فقط با ذکر ارجاع به خالق اثر می دهد.
 اگر این محتوا را بازسازی و منطبق می کنید یا بر اساس آن محتوایی می سازید باید برای استفاده از آن تحت لیسانس همانندی مجوز بدهید.
 <br>
