@@ -1,5 +1,6 @@
 <div lang="fa" dir="rtl">
 
+# فصل 9
 # آینده پول و مالی غیرمتمرکز (DeFi)
 
 > در اقتصاد بازار مبتنی بر تقسیم کار، نقش پول صادر شده توسط دولتها، تسهیل مبادلات کالا و خدمات است. پول، مبادلات اقتصادی را بسیار کارآمدتر از اقتصاد هدیه ای و اقتصاد مبادله ای می کند و از ناکارآمدی چنین سیستم هایی همانند مسئله "همزمانی خواسته ها" اجتناب می کند [^ 1]
@@ -154,6 +155,42 @@
 
 > ترکیب راه حل های مختلف DeFi، مانند "توکن های با ثبات"، "صرافی های غیرمتمرکز" و "وام های غیرمتمرکز"، می تواند محصولات کاملا جدیدی را در دسترس سرمایه گذاران خرد  و عموم مردم قرار دهد. چنین خدمات جدیدی می تواند در طولانی مدت، پویایی سیستم اقتصادی ما را تغییر داده و به ادغام اقتصاد واقعی و سیستم مالی کمک کند و تمایز آنها را به طور فزاینده ای غیرممکن سازد.
 
+## پاورقی ها
+
+[^ 1]: این فصل بر اساس متونی است که قبلاً منتشر شده است ، در اصل در:
+ Voshmgir, Shermin: "Token Economy — The Future of Currencies?", Medium blog, Jan 31, 2018: https://medium.com/crypto3conomics/token-economy-the-future-of-currencies-d26487fd3945.
+ نسخه های مختلف این متن در نشریه زیر منتشر شده است:
+https://www.creative.nrw.de/fileadmin/user_upload/Pdf/180423_HIDDENVALUES_148x210_DIGITAL.pdf https://www.derstandard.at/story/2000081901719/warum-bitcoin-keine-waehrung-ist Sinner, Martin; Harlinghausen, Curt Simon; Voshmgir, Shermin; Solmecke,Christian; Smith, Monika: “ Business Purpose Design Business Purpose Design”, 2018 Santiago Berlin GmbH
 
 
+## مراجع فصل و مطالعه بیشتر
 </div>
+
+* Atkeson, Andrew; Kehoe, Patrick J.: Deflation and Depression: Is There an Empirical Link?”, Federal Reserve Bank of Minneapolis, January 2004, retrieved from: https://www.minneapolisfed.org/research/sr/sr331.pdf
+* Dixon, Chris: “Crypto Tokens: A Breakthrough in Open Network Design”, Jun 1, 2017, retrieved from: https://medium.com/@cdixon/crypto-tokens-a-breakthrough-in-open-network-design-e600975be2ef
+* Chudzinski, Pawel: “Mapping the Emerging Non-Fungible Token Landscape”, Jun 15 2018, retrieved from: https://medium.com/point-nine-news/mapping-the-emerging-non-fungible-token-landscape-ee56f0d1079f
+* Flynn, Brian: “Designing Non-Fungible Tokens as Open Ecosystems”, August 7, 2018, retrieved from: https://tokeneconomy.co/designing-non-fungible-tokens-as-open-ecosystems-a0f28ae213ee
+* Flynn, Brian: "Designing for composability in crypto," NFTY News, Jul 29 2019, https://medium.com/nfty-news/designing-for-composability-in-crypto-6e138790a7d6
+* Freixas, X.; Giannini, C.; Hoggarth, G.; Soussa, F.: „Lender of Last Resort: What Have We Learned Since Bagehot?“, Journal of Financial Services Research. 18: 64, 2000
+* Friedman, Milton; Schwartz, Anna J.: “Has Government Any Role in Money?”, p. 289 - 314, Volume Title: published in “Money in Historical Perspective”, University of Chicago Press, 1987
+* Genestoux, Julien: “Non Fungible Tokens”, Hackernoon, March 5, 2018, retrieved from: https://hackernoon.com/non-fungible-tokens-5ba83906b275
+* Glatz, Florian: “A Blockchain Token Taxonomy”, September 10, 2016, retrieved from: https://medium.com/@heckerhut/a-blockchain-token-taxonomy-fadf5c56139a
+* Glazer, Phil: “An Overview of Non-fungible Tokens”, Crypto Research, April 2, 2018, retrieved from: https://hackernoon.com/an-overview-of-non-fungible-tokens-5f140c32a70a
+* Hayek, Friedrich: “The Denationalization of Money”, 1976 Hoffman, David: "Ethereum: The Digital Finance Stack," Jul 25 2019, https://medium.com/pov-crypto/ethereum-the-digital-finance-stack-4ba988c6c14b
+* Hummel, J. R.: „Death and Taxes, Including Inflation: the Public versus Economists“, Econ Journal Watch, Volume 4, Number 1, January 2007, pp 46-59, retrieved from: https://econjwatch.org/File+download/139/2007-01-hummel-com.pdf
+* Krugman, Paul. „Why is Deflation Bad?“. New York Times, August 2, 2010, retrieved from: https://krugman.blogs.nytimes.com/2010/08/02/why-is-deflation-bad/
+* Lewis, Anthony: “A gentle introduction to digital tokens”, Sept 28, 2015, retrieved from: https://bitsonblocks.net/2015/09/28/gentle-introduction-digital-tokens/
+* Mankiw, N. Gregory: „Macroeconomics“, 5th ed., 2002
+* Menger, Carl: “On the Origin of Money“, Economic Journal, Volume 2, 1892, pp. 239–55.
+* N.N.: “Getting Your Instant Nexo Loan in Three Easy Steps in 200+ jurisdictions and 45+ currencies,” Nexo Aug 28, 2018, https://medium.com/nexo/getting-your-nexo-loan-in-three-easy-steps-f0d4bec5c7ea
+* N.N.: “ERC-721 Hitting a Home Run”, 0xcert, May 31 2018, retrieved from: https://medium.com/0xcert/erc-721-hitting-a-home-run-77d6b4fca33d?source=read_next_metabar
+* N.N.: “Smart Event Ticketing Protocol”, GET Foundation Team, August 5, 2017, retrieved from: https://guts.tickets/files/GET-Whitepaper-GUTS-Tickets-latest.pdf
+* N.N.: “ERC-721,” retrieved from: http://erc721.org/
+* N.N.: “Ethereum mainnet token market capitalization”, retrieved from: https://etherscan.io/tokens
+* N.N.: “Fungible vs non-fungible tokens on the blockchain”, 0xcert, Apr 26 2018, retrieved from: https://medium.com/0xcert/fungible-vs-non-fungible-tokens-on-the-blockchain-ab4b12e0181a
+* N.N.: "Treatment of Crypto Assets in Macroeconomic Statistics", IMF, retrieved from: https://www.imf.org/external/pubs/ft/bop/2019/pdf/Clarification0422.pdf
+* Radocchia, Samantha: “How Non-Fungible Tokens From Physical Collectibles Are Strengthening Asset-Backed Securities”, Jul 5, 2018, retrieved from: https://www.forbes.com/sites/samantharadocchia/2018/07/05/how-non-fungible-tokens-from-physical-collectibles-are-strengthening-asset-backed-securities/#575d30ca1b2e
+* Srinivasan, Balaji S.: “Thoughts on Tokens Tokens are early today, but will transform technology tomorrow,” May 27, 2017, retrieved from: https://docs.google.com/document/d/1SAAsC7lDF4fj9lPo0qbE6nQqyfYXvQ4vVwQbrwQ6dKw/edit
+* Tomaino, Nick: “Tokens, Tokens and More Tokens Over 31M has been raised in token sales in the past 12 months. What’s really going on?”, May 1, 2017, retrieved from: https://thecontrol.co/tokens-tokens-and-more-tokens-d4b177fbb443
+* Voshmgir, Shermin: "Token Economy — The Future of Currencies?" Jan 31, 2018, retrieved from: https://medium.com/crypto3conomics/token-economy-the-future-of-currencies-d26487fd3945
+* Wikipedia contributors, "Money," Wikipedia, The Free Encyclopedia, https://en.wikipedia.org/wiki/Money (accessed February 10, 2020)
