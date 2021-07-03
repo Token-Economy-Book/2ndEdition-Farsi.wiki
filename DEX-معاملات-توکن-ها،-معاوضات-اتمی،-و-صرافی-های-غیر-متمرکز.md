@@ -26,7 +26,7 @@
 
 صرافی های توکن می توانند تصمیم بگیرند که آیا یک توکن را بپذیرند یا خیر.
 آنها در این اقتصاد در حال ظهور توکن، بازارساز و دروازه بان جدیدی شده اند.
-به عنوان مثال، در آگوست 2016 ، هنگامی که شبکه اتریوم آن هارد فورک بحث برانگیز را در نتیجه افتضاح TheDAO انجام داد، زنجیره کوتاهتر (اتریوم کلاسیک) هیچ ارزش بازاری نداشت.
+به عنوان مثال، در آگوست 2016 ، هنگامی که شبکه اتریوم آن هارد فورک بحث برانگیز را در نتیجه افتضاح TheDAO [^ 1] انجام داد، زنجیره کوتاهتر (اتریوم کلاسیک) هیچ ارزش بازاری نداشت.
  با این حال، هنگامی که صرافی آنلاین "Poloniex" تصمیم گرفت "اتریوم کلاسیک" را در فهرست خود جای دهد، پویایی بازار تغییر کرد و سایر صرافی ها نیز شروع به گنجاندن این توکن کردند. 
 با وجود اینکه اولین بار نبود که فورکی در یک شبکه بلاکچین اتفاق می افتاد، این اولین بار بود که توکن یک زنجیره اقلیت در یک صرافی لیست می شد و به این شبکه ارزش اقتصادی می داد.
 
@@ -142,4 +142,32 @@
 >  
 > یک صرافی کاملا غیرمتمرکز از معاوضه اتمی یا روش های مشابه و یک لایه جستجوگر اضافه استفاده می کند که امکان معامله بین دو دارنده توکن تصادفی را که یکدیگر را نمی شناسند، ممکن است در کشورهای مختلف زندگی کنند، و در غیر این صورت امکان دسترسی به هم را نداشته اند فراهم می کند. 
 
+
+## پاورقی ها:
+[^ 1]: یک آسیب پذیری در یکی از عملکردهای قرارداد هوشمند، طراحی شده برای نشان دادن حقوق اقلیت، مورد سو استفاده قرار گرفت و برای تخلیه 3.6 میلیون اتر از موجودی TheDAO (در آن زمان تقریباً 150 میلیون دلار) استفاده شد.
+
+
+## مراجع فصل و مطالعه بیشتر
+
 </div>
+
+* Borkowski, Michael; McDonald, Daniel; Ritzer, Christoph; Schulte, Stefan: “Towards Atomic Cross-Chain Token Transfers: State of the Art and Open Questions within TAST”, Pantos GmbH Vienna, May 2018, revised version 1.2, August 2018, retrieved from: https://www.dsg.tuwien.ac.at/projects/tast/pub/tast-white-paper-1.pdf
+* Gazi Güçlütürk, Osman: “TheDAO Hack explained: Unfortunate take off of smart contracts”, Aug 1, 2018: https://medium.com/@ogucluturk/the-dao-hack-explained-unfortunate-take-off-of-smart-contracts-2bd8c8db3562
+* Herlihy, Maurice: “Atomic Cross-Chain Swaps”, May 18, 2018: https://arxiv.org/pdf/1801.09515.pdf
+* Higgins, Stan: "The Bitfinex Bitcoin Hack: What We Know (And Don’t Know),” Aug 3, 2016, updated Jun 20, 2018, retrieved from: https://www.coindesk.com/bitfinex-bitcoin-hack-know-dont-know
+* Madeira, Antonio: “What Are Atomic Swaps?”, 28 Sep 2017: https://www.cryptocompare.com/coins/guides/what-are-atomic-swaps/
+* N.N.: “How to Steal 00 Million in Cryptocurrency,” Fortune Magazine, January 31, 2018, retrieved from: EST https://fortune.com/2018/01/31/coincheck-hack-how/
+* N.N.: “What Are Atomic Swaps?”, https://blockgeeks.com/guides/atomic-swaps/
+* N.N“.: Komodo White Paper”, https://komodoplatform.com/wp-content/uploads/2018/04/2018-04-04-Komodo-White-Paper-Full.pdf
+* N.N.: "5 Predictions for Our Security Token Futur" Coin Crunch, Jun 16, 2018: https://medium.com/hackernoon/5-predictions-for-our-security-token-futur-57ce9cf01256
+* Noashh: ”With Atomic Swaps, Komodo Supports 95% Of All Coins In Existence!”, March 16, 2018: https://komodoplatform.com/komodo-now-covers-atomic-swaps-between-95-of-all-coins-in-existence/
+* Binance: https://www.binance.com/en
+* Bisq: https://bisq.network/
+* EtherDelta: https://etherdelta.com/
+* Komodo: https://komodoplatform.com/
+* Mt. Gox Hack: https://en.wikipedia.org/wiki/Mt._Gox
+* OasisDex: https://developer.makerdao.com/oasis/
+* Pantos: https://pantos.io/
+* Poloniex: https://poloniex.com/
+* Radar Relay: https://radarrelay.com/
+* WavesDex: https://wavesplatform.com/products-exchange
