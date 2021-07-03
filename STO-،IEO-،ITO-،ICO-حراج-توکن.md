@@ -94,7 +94,7 @@
 صرف نظر از احساسات فعلی بازار، فروش توکن به یکی از محبوب ترین ابزارهای جذب سرمایه و  سرمایه گذاری تبدیل شده است.
 تخمین زده می شود که در سال 2016، حراج توکن ها بیش از ۶۰۰ میلیون دلار سرمایه گرد آورده است.
  برای سال 2017 حدود ۷ میلیارد دلار تخمین زده می شود.
-برای سال 2018، تخمین ها از ۱۳ میلیارد دلار تا 25 میلیارد دلار است، که برخی از حراج های جالب توجه به تنهایی بیش از یک میلیارد دلار جذب کرده اند مانند تلگرام (۱.۷ میلیارد دلار) یا EOS (۴.۱ میلیارد دلار)، و اکثرا بر اساس یک وعده ساده انجام شدند و اغلب هیچ محصولی وجود ندارد.
+برای سال 2018، تخمین ها از ۱۳ میلیارد دلار تا 25 میلیارد دلار است، که برخی از حراج های جالب توجه به تنهایی بیش از یک میلیارد دلار جذب کرده اند مانند تلگرام (۱.۷ میلیارد دلار)[^ 1] یا EOS [^ 2](۴.۱ میلیارد دلار)، و اکثرا بر اساس یک وعده ساده انجام شدند و اغلب هیچ محصولی وجود ندارد.[^ 3]
  با مقایسه این داده ها با اشکال سنتی تامین سرمایه، می توان دریافت که حجم تامین سرمایه جمعی جهانی در سال 2015 حدود ۳۴ میلیارد دلار بود و پیش بینی می شود تا سال 2025 به ۱۰۰ میلیارد دلار برسد.
 سرمایه گذاری در Global VC نیز در حال حاضر سالانه بیش از ۲۵۰ میلیارد دلار افزایش می یابد.
 
@@ -166,7 +166,7 @@
 مشابه ICO یا IEO، پارامترهای حراج توکن می توانند متفاوت باشند (قیمت گذاری، نوع توزیع، مقدار توکن های صادر شده). IEO ها یک روش مناسب برای انجام حراج توکن ارائه می دهند، در حالی که به طور خودکار توکن را برای مبادلات آینده در آن صرافی لیست می کنند.
 این باعث می شود که ریسک درج نشدن توکن کاهش پیدا کند.
 
-عرضه اولیه توکن در صرافی انعطاف پذیری بیشتری را نیز برای سرمایه گذاران فراهم می کند، زیرا آنها مجبور نیستند با یک توکن خاص پرداخت کنند، بلکه به طور بالقوه می توانند با هر یک از توکن هایی که قبلاً در آن صرافی واریز کرده اند هزینه را پرداخت نمایند. IEO ها خطر ورود سرمایه گذاران به "جنگ گاز" و نگرانی در مورد کارمزد های معامله را کاهش می دهند.
+عرضه اولیه توکن در صرافی انعطاف پذیری بیشتری را نیز برای سرمایه گذاران فراهم می کند، زیرا آنها مجبور نیستند با یک توکن خاص پرداخت کنند، بلکه به طور بالقوه می توانند با هر یک از توکن هایی که قبلاً در آن صرافی واریز کرده اند هزینه را پرداخت نمایند. IEO ها خطر ورود سرمایه گذاران به "جنگ گاز"[^ 4] و نگرانی در مورد کارمزد های معامله را کاهش می دهند.
 همچنین وقتی سرمایه گذاران قبلاً در یک صرافی ثبت نام کرده باشند، از گذراندن مجدد مراحل شناسایی معاف هستند.
 از آنجایی که صرافی ها نمی خواهند شهرت خود را از دست دهند، می توان انتظار داشت که آنها صادر کننده توکن را مورد بررسی قرار دهند، تجزیه و تحلیل فنی انجام دهند و پتانسیل توکن را ارزیابی کنند، و امکان حراج توکن کلاهبرداران را کاهش می دهد، در نتیجه سطح خاصی از حفاظت از سرمایه گذاران را بوجود می آورد.
  به این ترتیب، صرافی ها می توانند استاندارد سازی لازم را برای این صنعت ایجاد کنند.
@@ -211,4 +211,52 @@
 > این باعث می شود که ریسک درج نشدن توکن کاهش پیدا کند.
 > عرضه اولیه توکن در صرافی انعطاف پذیری بیشتری را نیز برای سرمایه گذاران فراهم می کند، زیرا آنها مجبور نیستند با یک توکن خاص پرداخت کنند، بلکه به طور بالقوه می توانند با هر یک از توکن هایی که قبلاً در آن صرافی واریز کرده اند هزینه را پرداخت نمایند.
 
+## پاورقی ها
+
+[^ 1]: تلگرام پس از جمع آوری بیش از 1.7 میلیارد دلار در پیش فروش خصوصی، كه معمولاً به صندوق های سرمایه گذاری ها و سرمایه گذاران بزرگتر اجازه می دهد توكن ها را با قیمت پایین تر خریداری كنند، فروش عمومی توكن خود را لغو كرد. مشخص نیست که آیا آنها از قبل به اندازه کافی سرمایه گردآوری کرده اند یا مسائل نظارتی آنها را مجبور به کنار گذاشتن فروش عمومی کرده است. گزارش ها ادعا می کنند که کمتر از 200 سرمایه گذار کل این مبلغ را تأمین کرده اند.
+
+[^ 2]: فروش توکن EOS یک سال کامل (ژوئن 2017 تا ژوئن 2018) به طول انجامید. سپس شبکه اصلی آنها هنگام راه اندازی دارای برخی مشکلات بود و حداقل برای دو هفته نمی توانست راه اندازی شود، این مشکلات بعداً دوباره تکرار شدند.
+
+[^ 3]: این آمارها به دلیل کمبود استانداردهای گزارشگری و این واقعیت که بخش قابل توجهی از توکن ها در پیش فروش به تعداد مشخصی از سرمایه گذاران غالباً نامشان افشا نشده ارائه می شود، متفاوت است.
+
+[^ 4]: در اتریوم، تراکنش ها می توانند از "ارسال پول" ساده تا تعاملات پیچیده قرارداد هوشمند باشد. برای انعکاس تفاوت، تراکنش ها گاز مصرف می کنند - معیاری از مراحل محاسباتی. کاربران نمی توانند تعداد مراحل محاسباتی مورد نیاز برای یک اقدام را تغییر دهند، اما آنها می توانند تصمیم بگیرند که چه مقدار مایل هستند برای این مراحل محاسباتی هزینه کنند. با پرداخت یک قیمت بالاتر یا پایین در هر مرحله محاسباتی، آنها می توانند به استخراج کنندگان کمک کنند تا تصمیم بگیرند که تراکنش را در بلوک بعدی قرار دهند یا نه. در یک جنگ گاز، چندین کاربر برای کسب جا در بلوک بعدی در حال رقابت هستند. به خصوص در زمان ICO، قرار گرفتن در بلوک بعدی یا نبودن آن می تواند در موفقیت در یک حراج تفاوت ایجاد کند. در زمان اوج مصرف، کاربران چندین برابر کارمزد متوسط تراکنش را پرداخت کرده اند، و به طور موثر از یکدیگر سبقت گرفته اند تا ماینرها تراکنششان را در اسرع وقت به بلوک اضافه کنند.
+
+## مراجع فصل و مطالعه بیشتر
 </div>
+
+* Alethio: “A Retrospective of the EOS Token Sale”, Oct 25, 2018: https://media.consensys.net/a-retrospective-of-the-eos-token-sale-172d3437932b
+* Baker, Paddy: “ETCDev Shuts Down As Crash Destroys Company Finances The market downturn meant it could no longer remain in operation”, Dec 3, 2018: https://cryptobriefing.com/etcdev-ethereum-classic/
+* Bansal, Lalit: “Initial Exchange Offering (IEO) is the new ICO”, ICO Bench, 29 Mar 2019: https://icobench.com/thebench-post/260-initial-exchange-offering-ieo-is-the-new-ico
+* Biggs, John: “Steemit, a decentralized sharing system, lays off 70% of staff”, Nov 28, 2018: https://techcrunch.com/2018/11/28/Steemit-a-decentralized-sharing-system-lays-of-70-of-staff/?guccounter=2
+* Castor, Amy: “The Ethereum ICO: Where did all the tokens go?” Dec 2018: https://theblockcrypto.com/2018/12/18/the-ethereum-ico-where-did-all-the-tokens-go
+* Cremades, Alejandro: “Venture Capital Investors That Every Entrepreneur Should Be Pitching Right Now”, Jul 18, 2018, https://forbes.com/sites/alejandrocremades/2018/07/18/top-10-venture-capital-investors- that-every-entrepreneur-should-be-pitching-right-now/#784eb7d1ceda
+* Curran, Brian: “What Is an IEO? Complete Guide to Initial Exchange Offerings”, April 5, 2019: https://blockonomi.com/what-is-an-ieo/
+* De la Rouviere Simon: “Exploring Continuous Token Models: Towards a Million Networks of Value”, Feb 9, 2017: https://media.consensys.net/exploring-continuous-token-models-towards-a-million-networks-of-value-fff153175776
+* DeSue, Tedra: “Going Dutch Leaves Gnosis ICO Investors Unhappy”, August 23, 2017: https://cryptovest.com/reviews/gnosis-leaves-investors-unhappy/
+* Huang, Zheping: “How China’s crackdown helped Binance become the world’s largest cryptocurrency exchange”, 3 Oct, 2018: https://www.scmp.com/tech/start-ups/article/2166704/how-chinas-crackdown-helped-binance-become-worlds-largest
+* Lee, Justina: “How Much Have ICOs Raised in 2018? Depends on Who You Ask”, November 5, 2018: https://www.bloomberg.com/news/articles/2018-11-05/how-much-have-token-sales-raised-in-2018-depends-on-who-you-ask
+* N.N.: „Guidance on Cryptoassets“ Financial Conduct Authority, UK, CP 19/3 January 2019: https://www.fca.org.uk/publication/consultation/cp19-03.pdf
+* Kauflin, Jeff: “Where did the Money go?”, Forbes, https://www.forbes.com/sites/jeffkauflin/2018/10/29/where-did-the-money-go-inside-the-big-crypto-icos-of-2017/
+* Lielacher, Alex: “The Cost to Get Listed on a Crypto Exchange”, September 18, 2018: https://www.bitcoinmarketjournal.com/crypto-exchange/
+* Little, W., 2017, “A Primer on Blockchains, Protocols, and Token Sales”, https://hackernoon.com/aprimer-on-blockchains-protocols-and-token-sales-9ebe117b5759
+* Marinoff, Nick: “Binance Says All Listing Fees Will be Disclosed and Donated to Charity”, October 9, 2018: https://blockonomi.com/binance-listing-fees-charity/
+* McIntosh, Rachel: “Pay for Play: Why Exchange’s Token Listing Fees are Bad for the Industry”, September 20, 2018: https://www.financemagnates.com/cryptocurrency/news/pay-for-play-why-exchanges-token-listing-fees-are-bad-for-the-industry/
+* N.N.: UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM D Notice of Exempt Offering of Securities: https://www.sec.gov/Archi-ves/edgar/data/1729650/000095017218000060/xslFormDX01/primary_doc.xml
+* N.N.: “Crowdfunding Statistics”, www.sdfinance.undp.org/content/sdfinance/en/home/solutions/template-fiche12.html#mst-803174702-1
+* N.N.: “Initial Coin Offerings”, PWC Report, June 2018, https://cryptovalley.swiss/wp-content/uploads/20180628_PwC-S-CVA-ICO-Report_EN.pdf
+* N.N.: “Initial coin offerings (ICOs)”, EY research, December 2017, https://www.ey.com/Publication/vwLUAssets/ey-research-initial-coin-offerings-icos/$File/ey-research-initial-coin-offerings-icos.pdf
+* N.N.: “Cryptoasset Market Coverage Initiation: Network Creation”, July 11, 2018: * https://research.bloomberg.com/pub/res/d28giW28tf6G7T_Wr77aU0gDgFQ
+* N.N.: “Token Sales”, Data Set, https://www.tokendata.io
+* N.N.: “Initial Coin Offerings - ICOs”, BlockchainHub, September 2017: https://blockchainhub.net/ico-initial-coin-offerings/
+* N.N.: ”ICO portfolio is down by 66% in the first half of 2018, according to EY study”, Press release, 19 Oct 2018: https://www.ey.com/en_gl/news/2018/10/i-c-o-portfolio-is-down-by-sixty-six-percent-in-the-first-half-according-to-ey-study
+* N.N.: “Security Token Offerings in Singapore”, January 22, 2019: https://www.cnplaw.com/security-token-offerings-in-singapore/
+* N.N.: “Biggest ICO Exit scam to date in Vietnam – 60 million raised and disappeared”, April 12, 2018: https://decentralpost.com/2018/04/12/biggest-ico-exit-scam-to-date-in-vietnam-660-millionraised-and-disappeared/
+* Sedgwick, Kai: “46% of Last Year’s ICOs Have Failed Already”, Feb 23, 2018: https://news.bitcoin.com/46-last-years-icos-failed-already/
+* Shen, Lucinda: “The Price of Bitcoin Cratered in 2018. But Here‘s Why ICOs and VC Funding to Crypto Is Breaking Records”, June 1, 2018: http://fortune.com/2018/06/01/bitcoin-price-ico-2018-record-billions/)
+* Tucker, Jeffrey: “Despite What You Hear, The ICO Is Not Over”, Aug 18, 2018: https://www.forbes.com/sites/jeffreytucker/2018/08/18/despite-what-you-hear-the-ico-is-not-rip/#796c27f53192
+* Woodford, Isabel: “Surviving the crypto price-plunge: the ICO projects weathering the storm”, Dec 11, 2018: https://theblockcrypto.com/2018/12/11/surviving-the-crypto-price-plunge- the-ico-projects-weathering-the-storm/
+* Varshney, Neer“The EOS mainnet nightmare: How not to launch a blockchain network”, June 8, 2018: https://thenextweb.com/hardfork/2018/06/08/eos-mainnet-nightmare/
+* Vigna, Paul: “Telegram Messaging App Scraps Plans for Public Coin Offering”, May 2, 2018: https://www.wsj.com/articles/telegram-messaging-app-scraps-plans-for-public-coin-offering-1525281933
+* FINMA, Switzerland: https://www.finma.ch/en/
+* SEC, USA: https://www.sec.gov/ICO
+* MAS, Singapore: http://www.mas.gov.sg
