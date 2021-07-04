@@ -1,5 +1,6 @@
 <div lang="fa" dir="rtl">
 
+# فصل 5
 # اقتصاد سازمانی شبکه های وب۳ و سایر سازمانهای خودگردان غیرمتمرکز (DAO ها)
 
 >  
@@ -9,7 +10,7 @@
 >  معمولاً از آنها به عنوان سازمانهای خودگردان غیرمتمرکز( DAO) یاد می شود
  
 
-شبکه های بلاکچین و دفترهای توزیع شده مشابه می توانند ساختارهای سنتی حاکمیت را متحول کرده و نحوه فعلی سازماندهی جامعه را به چالش بکشند.
+شبکه های بلاکچین و دفترهای توزیع شده مشابه می توانند ساختارهای سنتی حاکمیت[^ 1] را متحول کرده و نحوه فعلی سازماندهی جامعه را به چالش بکشند.
 آنها می توانند:
 (1) با فراهم آوردن شفافیت، معضل رئیس/مرئوس را در سازمان کاهش دهند.
 (2) تشویق بازیگران شبکه با یک توکن داخلی که در نتیجه کاهش واسطه ها هزینه های مدیریت  را به همراه دارد،
@@ -48,7 +49,7 @@
  
 این مورد استفاده اولیه از DAO مبتنی بر قرارداد هوشمند نشان داد آنچه را که شبکه بیتکوین با یک پروتکل اجماع پیچیده، با تکیه بر چندین دهه تحقیق کاربردی و نظری حل کرده است، نمی توان به سادگی با چند خط کد تکرار کرد.
 هدف TheDAO با شبکه بیتکوین متفاوت بود و بنابراین به نوع جدیدی از مکانیزم کنترل مقاوم در برابر حمله احتیاج داشت، اما قوانین حاکمیت TheDAO فقط در چند ماه، آن هم عمدتا توسط مهندسانی که هیچ گونه تخصص در زمینه حاکمیت نداشتند تدوین شده بودند.
-قواعد حاکمیتی توکن های DAO بر اساس فرضیات بیش از حد ساده در مورد رفتار دارندگان توکن بنا شده بود: آنها پدیده های روانشناسی ای مانند "مشکل پرداخت نکردن سهم توسط افراد"  یا "عقلانیت محدود" را که موضوعات رشته رفتارشناسی اقتصادی است در نظر نگرفته بودند (بیشتر بخوانید: قسمت 4 - توکن های هدفمند).
+قواعد حاکمیتی توکن های DAO بر اساس فرضیات بیش از حد ساده در مورد رفتار دارندگان توکن بنا شده بود: آنها پدیده های روانشناسی ای مانند "سوارکاران رایگان"[^ 2]  یا "عقلانیت محدود"[^ 3] را که موضوعات رشته رفتارشناسی اقتصادی است در نظر نگرفته بودند (بیشتر بخوانید: قسمت 4 - توکن های هدفمند).
 در عوض، آنها طرح حاکمیت توکن خود را بر این فرض بنا نهادند که دارندگان توکن های خرد از رفتار دارندگان توکن های کلان تقلید می کنند، زیرا تصور می شد وقت بیشتری برای تصمیم گیری معقول صرف می کنند چون "درگیری بیشتری در بازی" دارند.
 در واقعیت، بیشتر دارندگان توکن های کوچک به هیچ وجه در هیچ فرآیند رأی گیری شرکت نمی کردند، احتمالاً امیدوار بودند که دیگر دارندگان توکن از طرف آنها تصمیم درستی بگیرند.
 علاوه بر این، روند رای گیری شامل مداخله شخصی - با قابلیت استفاده از کیف پول بد - بود که بسیاری از دارندگان توکن کوچکتر و آن هایی که از مهارت فنی کمتری برخوردار بودند، از شرکت در فرایندهای رای گیری خارج می کرد.
@@ -111,7 +112,7 @@ Prosumer=producer+consumer
 عناصر دموکراسی مایع را می توان در سطح پروتکل(استخرهای استخراج با اثبات کار یا اثبات سهام واگذار شده) و در سطح قرارداد هوشمند با هزینه های عملیاتی کمتر نسبت به دنیای "خارج از زنجیره" که امروز در آن زندگی می کنیم، به کار برد.
 انجام وظایف شبکه را می توان با توکن شبکه پاداش داد.
 از توکن ها می توان برای اعمال حق رأی نیز استفاده کرد.
-پس از استقرار، یک سازمان خودگردان کاملا غیرمتمرکز، مستقل از سازنده آن است و توسط یک فرد تنها کنترل نمی شود بلکه فقط توسط اجماع عمومی اکثریت شرکت کنندگان سازمان توسط کنترل می گردد.
+پس از استقرار، یک سازمان خودگردان کاملا غیرمتمرکز، مستقل از سازنده آن است و توسط یک فرد تنها کنترل نمی شود بلکه فقط توسط اجماع عمومی اکثریت شرکت کنندگان سازمان توسط کنترل می گردد[^ 4].
 قوانین دقیق اکثریت در پروتکل اجماع یا قرارداد هوشمند کدنویسی شده تعریف شده است، و از موردی به مورد دیگر متفاوت است.
 این DAO ها توانایی حل مشکلات هماهنگی جهانی مانند عدم شفافیت در زنجیره های تأمین بین المللی و عدم قابلیت اجرای سیاست گذاری جهانی را دارند.
 این احتمالاً یکی از دلایلی است که بسیاری از موسسات سازمان ملل متحد در حال بررسی اپلیکیشن های و کاربردهای قرارداد هوشمند هستند، مانند برنامه جهانی غذاUNICEF ، UNOPS و UNDP.
@@ -191,15 +192,14 @@ DAO ها منبع باز بوده، بنابراین شفاف هستند و اگ
 منظور از سیاست پولی مدیریت عرضه پول یک ارز ملی از جمله تحریک نرخ بهره است که توسط بانک های مرکزی، تابلوهای ارزی و سایر مراجع نظارتی مربوطه جهت دستیابی به اهداف اقتصاد کلان مانند تورم، مصرف، رشد اقتصادی و نقدینگی، تعیین استراتژی شده و اجرایی شده اند. 
 هدف اصلی اکثر بانکهای مرکزی مدیریت تورم به همراه کاهش بیکاری است.
 در این موارد، هدف معمولاً دستیابی به رشد اقتصادی یا حداقل ثبات است که با معیار GDP (تولید ناخالص داخلی) اندازه گیری می شود، تا نرخ بیکاری پایین و نرخ مبادلات خارجی پایدار حفظ شود.
-بیشتر بانک های مرکزی برای تنظیم سیاست های پولی یک کشور از ترکیبی از ابزارهای زیر استفاده می کنند:  1) عملیات های بازار آزاد  2)  الزامات ذخیره ارزی  3) مداخله در نرخ تبدیل ارزی  و 4) نرخ بهره کوتاه مدت.
+بیشتر بانک های مرکزی برای تنظیم سیاست های پولی یک کشور از ترکیبی از ابزارهای زیر استفاده می کنند:  1) عملیات های بازار آزاد[^ 5]  2)  الزامات ذخیره ارزی[^ 6]  3) مداخله در نرخ تبدیل ارزی  و 4) نرخ بهره کوتاه مدت.
  
 سیاست عرضه توکن یک شبکه بلاکچین را می توان "سیاست پولی" یک شبکه بلاکچین دانست.
 این سیاست عرضه توکن در پروتکل تعریف شده است و تأمین و در دسترس بودن توکن شبکه اصلی را تعیین می کند.
 همانطور که سیاست های پولی کشورها ممکن است از کشوری به کشور دیگر متفاوت باشد، سیاست های ارائه توکن شبکه های بلاکچین و سایر DAO ها نیز می تواند تفاوت زیادی داشته باشد و زمینه جدیدی از تحقیق و توسعه کاربردی را ارائه دهد.
- 
 مقدار عرضه توکن می تواند از همان ابتدا ثابت باشد، همانطور که در مورد شبکه بیت کوین اتفاق می افتد، یا مانند مورد شبکه اتریوم مشخص نشده باشد. 
-به عنوان مثال مقدار عرضه توکن بیتکوین در پروتکل تنظیم شده و قبل از اجرای پروتکل و استقرار آن تعریف شده است.
 
+به عنوان مثال مقدار عرضه توکن بیتکوین در پروتکل تنظیم شده و قبل از اجرای پروتکل و استقرار آن تعریف شده است.
 هر بار که یک استخراج کننده بلوکی جدید را کشف می کند، BTC جدید ایجاد می شود.
 اولین BTC در بلوک پیدایش در سال ۲۰۰۹ ایجاد شد.
 تعداد بیتکوین تولید شده هر بلوک در هر ۲۱۰۰۰۰ بلوک یا تقریباً هر چهار سال، ۵۰ درصد کاهش می یابد.
@@ -208,7 +208,7 @@ DAO ها منبع باز بوده، بنابراین شفاف هستند و اگ
 استخراج کنندگان علی رغم کاهش جوایز بلوکی، همچنان برای حفظ شبکه انگیزه دارند، زیرا می توانند در ازای تامین امنیت تراکنش ها، کارمزد دریافت کنند.
 تغییر سیاست پولی شبکه بیتکوین به اجماع اکثریت بازیگران شبکه نیاز دارد که ممکن، اما بعید است.
 نرخ تورم توکن با توجه به تعداد توکن های تازه استخراج شده در هر سال، منهای مقدار توکن های سوخته تعیین می شود.
-اگر یک پروتکل با یک توکن ثابت عرضه شود،  درصورتی که تقاضای توکن با در نظر گرفتن به توکن های از دست رفته، از عرضه توکن های جدید فراتر رود، منبع عرضه ثابت به طور بالقوه به توسعه تورمی قیمت توکن بومی منجر می شود.
+اگر یک پروتکل با یک توکن ثابت عرضه شود،  درصورتی که تقاضای توکن با در نظر گرفتن به توکن های از دست رفته، از عرضه توکن های جدید فراتر رود، منبع عرضه ثابت به طور بالقوه به توسعه تورمی قیمت توکن بومی منجر می شود[^ 7].
  
 مقدار عرضه توکن اتریوم از قبل تعریف نشده بود بلکه به طور جمعی توسط سهامداران شبکه اداره شد:  1) توسعه دهندگان  2) نود های کامل  3) ماینرها و دیگر اعضای شبکه.
 ۶۰ میلیون اتر ETH در بلوک پیدایش به شرکت کنندگان اولیه در حراج ابتدایی توکن اختصاص یافت.
@@ -217,7 +217,7 @@ DAO ها منبع باز بوده، بنابراین شفاف هستند و اگ
 رویدادی که میزان صدور پاداش بلوک را تحت تأثیر قرار داد، "فورک Homestead"  در سال ۲۰۱۶ بود.
 در این واقعه، زمان بلوک کاهش یافت، که به طور موقت منجر به افزایش نرخ صدور شد.
 در سال ۲۰۱۷، مکانیزمی فعال شد که دشواری استخراج یک بلوک را افزایش داد، که باعث کند شدن استخراج بلوک ها و کاهش صدور توکن های تازه استخراج شده می شود.
-از آن به عنوان "بمب دشواری" یا "عصر یخبندان اتریوم" یاد می شود.
+از آن به عنوان "بمب دشواری"[^ 8] یا "عصر یخبندان اتریوم" یاد می شود.
 بعداً در همان سال، "فورک بیزانس" آزاد شد و پاداش بلوک را از ۵ به ۳ اتر کاهش یافت.
 جدیدترین افت پاداش از ۳ به ۲ اتر در سال ۲۰۱۹ بود.
  
@@ -233,7 +233,7 @@ DAO ها منبع باز بوده، بنابراین شفاف هستند و اگ
  
 در شبکه های بلاکچین عمومی و بدون مجوز، سیاست مالی می تواند با سطح "هزینه های تراکنش" که شخص باید برای تراکنش های شبکه پرداخت کند، منعکس شود.
 این ممکن است با مالیات بر ارزش افزوده ای که دولت ها جمع می کنند قابل مقایسه باشد، فقط این است که ماموران جمع اوری مالیات، در مورد بلاکچین عمومی، نود های مستقلی هستند که تراکنش ها را تأیید می کنند و برای خدماتشان به شبکه پاداش می گیرند.
-در مدل اثبات سهام، سازوکارهای "سیاست مالی" در متغیرهای پروتکل مانند  1) گرو گذاری، 2) دوره های واگذاری، و 3) استخرهای ذخیره ای که براساس مکانیزم های منحنی پیوند پر یا خالی می شوند، منعکس می شوند.
+در مدل اثبات سهام، سازوکارهای "سیاست مالی" در متغیرهای پروتکل مانند  1) گرو گذاری، 2) دوره های واگذاری، و 3) استخرهای ذخیره ای که براساس مکانیزم های منحنی پیوند پر یا خالی می شوند، منعکس می شوند[^ 9].
 
 ## خلاصه فصل ۶
 
@@ -271,5 +271,88 @@ DAO ها منبع باز بوده، بنابراین شفاف هستند و اگ
 >   سیاست پولی یک توکن شبکه، عرضه و در دسترس بودن این توکن ها را تعیین می کند.
 >  این سیاست های پولی یا "تأمین توکن" می تواند از شبکه ای به شبکه دیگر بسیار متفاوت باشد.
 
+## پاورقی ها
 
+[^ 1]: "حاکمیت" یک اصطلاح علوم سیاسی است که به قوانین، هنجارها و اقدامات نحوه تعامل افراد در یک جامعه یا سازمان - اعم از رسمی یا غیررسمی - اشاره دارد.
+
+[^ 2]: مسئله "سواری رایگان" به اعضای یک گروه مربوط می شود که از اینکه می توانند بدون کمک و مشارکت در گروه، از یک منبع مشترک یا کالای جمعی بهره ببرند، سو استفده می کنند.
+
+[^ 3]: اقتصاد رفتاری فرض می کند که عقلانیت افراد و موسسات "محدود" است و 90 درصد تصمیمات آنها بر اساس میانبرهای ذهنی یا "قوانین سرانگشتی" است. به خصوص تحت فشار و در شرایط عدم اطمینان زیاد، افراد تمایل دارند که به شواهد و کلیشه های روایی اعتماد کنند تا به آنها کمک کند سریعتر وقایع را درک کنند و به آنها واکنش نشان دهند.
+
+[^ 4]: با این حال، در برخی از کشورها، مانند اتریش، در ادبیات حقوقی روندهایی وجود دارد که DAO را به عنوان یک مشارکت در قانون مدنی ببینند، "Gesellschaften bürgerlichen Rechts (GesBR)" مطابق با ABGB 1175 §§. مشارکت در قانون مدنی به اجتماع افراد یا شرکتهایی گفته می شود که برای رسیدن به یک هدف مشترک متحد می شوند. در حالی که توافق نامه همکاری کتبی توصیه می شود، اما اجباری نیست. همه شرکا با دارایی های خصوصی خود در قبال بدهی های شرکت مسئول هستند. حتی اگر کسی DAO ها را به عنوان GesBR طبقه بندی کند، بسیاری از مشکلات حل نشده (به عنوان مثال مسئولیت همبستگی) همچنان وجود دارد.
+
+[^ 5]: عملیات بازار آزاد نحوه و زمان خرید یا فروش اوراق بهادارتوسط بانک مرکزی با بانکهای خصوصی جهت تنظیم میزان اعتبار بانکهای خصوصی برای مشتریان و مشاغل را مشخص  می کند.
+
+[^ 6]: ذخیره الزامی به پولی که بانکها باید هر شب در گاوصندوق های خود یا نزد بانک مرکزی نگه دارند، اشاره دارد. ذخیره الزامی اندک این امکان را به بانک ها می دهد که میزان بیشتری از سپرده ها را وام دهند و میزان اعتبارات را افزایش دهند. نیاز به ذخیره الزامی بالا، حجم اعتبار را کاهش می دهد.
+
+[^ 7]: برآوردی وجود دارد که تقریباً 3.7 میلیون BTC صادر شده تا به امروز، در نتیجه عدم دسترسی افراد به کلیدهای شخصی خود، برای همیشه از دست رفته است.
+
+[^ 8]: بمب دشواری، مکانیزمی از "عصر یخبندان اتریوم" است که طی آن پروتکل اتریوم از اثبات کار، که به استخراج کنندگان اجازه می دهد ETH را با رقابت در برابر یکدیگر برای یافتن مقدار هش به دست آورند، به اثبات سهام  تغییر می کند، که در آن جوایز به مقدار توکن های شما یا توکن هایی که به اشتراک گذاشته اید بستگی دارد. بمب دشواری قطعه ای از کد است که سطح دشواری استخراج بلوک در بلاکچین اتریوم را با گذشت زمان افزایش می دهد تا به عنوان یک عامل بازدارنده برای ماینرها عمل کند و انتقال به PoS را تسهیل نماید. با افزایش سطح دشواری، استخراج کنندگان کار سخت تری برای کسب ETH خواهند داشت. در غیر این صورت، آنها احتمالاً شبکه اتریوم را برای ادامه دریافت پاداش استخراج منشعب می کنند.
+
+[^ 9]: منحنی پیوند یک قرارداد هوشمند است که رابطه بین قیمت و عرضه توکن را از طریق یک منحنی ریاضی تعریف می کند. قراردادهای منحنی پیوند توکن های خاص خود را از طریق توابع خرید و فروش صادر می کنند. آنها یک عامل اولیه در حال ظهور اقتصاد کریپتوهستند که می توانند کشف قیمت و بازارهای خودگردان را امکان پذیر کنند. آنها در ساده ترین شکل خود به عنوان یک بازارساز خودکار عمل می کنند. این قرارداد می تواند وثیقه را بپذیرد و در عوض توکن بومی خود را صادر کند و بالعکس. آنها دارای ویژگی بدهی و حقوق صاحبان سهام هستند و می توانند مشارکت جمعی در پروژه ها را تشویق کنند.
+
+## مراجع فصل و مطالعه بیشتر
 </div>
+
+* Bevir, Mark: “Governance: A very short introduction”, Oxford University Press, 2013
+* Buterin, Vitalik: “DAOs, DACs, DAs and More: An Incomplete Terminology Guide”, May 6, 2014: https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide/ Caplan, Bryan: “From Friedman to Wittman: The Transformation of Chicago Political Economy”, Econ Journal Watch, Issue 2(1) Pages 1-21. 2005
+* Chavance, Bernard: “Institutional Economics,” Routledge Frontiers of Political Economy, 2009, http://ipaa.ir/files/site1/pages/0415449111%20-%20Institutional%20Economics.pdf
+* Chappelow, Jim: "Monetary Policy", Investopedia: https://www.investopedia.com/terms/m/monetarypolicy.asp (accessed Nov 12, 2018).
+* Coase, Ronald: “The Nature of the Firm”, Economica. Blackwell Publishing, 386–405, 1937
+* Crouch, C.: “Coping with Post-democracy”, Fabian Society, 2000
+* Dahlman Carl J.: ”The Problem of Externality”, Journal of Law and Economics. 22 (1): 141–162, 1979
+* Downs Anthony: “An Economic Theory of Political Action in a Democracy”, Journal of Political Economy, The University of Chicago Press. 65 (2): 135–150, 2014
+* Eisenhardt, K.M.; Graebner, M.E; “Theory building from cases: opportunities and challenges”, Academy of Management Journal, 50, 25-32, 2007
+* Eisenhardt, Kathleen: “Agency Theory: An Assessment and Review. The Academy of Management Review, 14(1), 57–74, 1989
+* Empson, L.: “My affair with the “other:” Identity journeys across the research–practice divide,” Journal of Management Inquiry, 22, 229-248.
+* EthHub Contributors: "Monetary Policy", Ethhub: http://ethhub.eth.link/ethereum-basics/monetary-policy/ (retrieved Feb 2 2019)
+* Fierlbeck, Katherine: “Globalizing Democracy: Power, Legitimacy and the Interpretation of democratic ideas,” Manchester University Press. 1998
+* Ford Brian: “Delegative Democracy,” 2002, retrieved from: http://www.brynosaurus.com/deleg/deleg.pdf
+* Ford Bryan: “Delegative Democracy Revisited,” Nov 16 2014, retrieved from: http://bford.github.io/2014/11/16/deleg.html
+* Friedman, Milton: “A Monetary and Fiscal Framework for Economic Stability” American Economic Review. 38 (3): 245–264. 1948
+* Friedman, Milton: “A Program for Monetary Stability. Fordham University Press. 1960
+* George, G., Haas, M.R. & Pentland, A.: “Big Data and Management,” Academy of Management Journal, 57, 321-326. 2014
+* Giddens, A.: “The Constitution of Society,” Berkeley, CA, University of California Press. 1984
+* Hayek, Friedrich: “Law, Legislation and Liberty: Volume 1: Rules and Order. London: Routledge. p. 37. 1998
+* Hayek, Friedrich: Studies in Philosophy, Politics and Economics. London: Routledge. p. 26. 1967
+* Hayek, Friedrich: "Competition as a discovery procedure". The Quarterly Journal of Austrian Economics. 5: 12. 2002
+* Hayek, Friedrich: “Law, Legislation and Liberty: Volume 3: the Political Order of a Free People. London: Routledge. p. 158. 1998
+* Jensen, Michael & Meckling William: “Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure”, Journal of Financial Economics. 3(4): 305–360, 1976
+* Kim, Christine: “Ethereum’s Blockchain Is Once Again Feeling the ‘Difficulty Bomb’ Effect”, Feb 14, 2019: https://www.coindesk.com/ethereum-blockchain-feeling-the-difficulty-bomb-effect
+* Hamilton, W.: “The institutional approach to economic theory’, American Economic Review, 9(1), March: 309–18, 1919
+* Hamilton, W.: “Institution”, in E. Seligman and A. Johnson (eds), Encyclopaedia of the Social Sciences, vol. 8, New York, Macmillan (repr. in Journal of Institutional Economics, 1(2), December, 1932
+* Hamilton, David: “Why is Institutional economics not institutional?“ The American Journal of Economics and Sociology. Vol. 21. no. 3. July 1962. pp. 309–17.
+* Heckscher, C.; Donnellon, A. (Editors): “The Post-Bureaucratic Organization: New Perspectives on Organizational Change,” Sage Publications. 1994
+* Hurwicz, Leonid; Reiter, Stanley: ”Designing Economic Mechanisms”, Cambridge University, 2006
+* Jacobides., M. G.: “The inherent limits of organizational structure and the unfulfilled role of hierarchy: Lessons from a near-war”, Organization Science, 18, 3, 455-477, 2007
+* Matsusaka, J.G.: “Direct democracy works,” The Journal of Economic Perspectives, 19, 185-206. 2005
+* Nelson, Edward: “Milton Friedman and U.S. Monetary History: 1961–2006,“ Federal Reserve Bank of St. Louis Review (89 (3)): 171. 2007
+* O‘Donnell Guillermo: “Why the rule of law matters,” in Larry Diamond & Leonardo Morlino, Assessing the quality of democracy, Baltimore: Johns Hopkins University Press. 2005
+* Olpinski Maciej, 2016, May 5, Why I no longer explain Ethereum as a ‘World Computer’, Medium Blog Post. https://medium.com/@maciejolpinski/why-i-no-longer-explain-ether-eum-as-a-world-computer-5adf7220b3eb#.smx6d7vm2
+* Olpinski, Maciej: “Explaining DAOs to a non-technical person in 10 points”, Apr 13, 2016: https://medium.com/@maciejolpinski/explaining-daos-to-a-non-technical-person-in-10-points-9a9618e718e8
+* Olpinski Maciej, 2016, Nov 2, Building ‘Google For The Economic Web’ on The Ethereum Blockchain, Medium Blog Post. Blockchain.https://blog.userfeeds.io/building-google-for-the-economic-web-on-the-ethereum-blockchain-de27cb3d23b#.ski5jhoye
+* Paulin, A.: “Through liquid democracy to sustainable non-bureaucratic government,” Proceedings of the International Conference for E-Democracy and Open Government, 205-217. 2014
+* Roberts, Jeff John; Rapp, Nicholas: “Nearly 4 Million Bitcoins Lost Forever, New Study Says”, November 25, 2017, retrieved from: https://fortune.com/2017/11/25/lost-bitcoins/
+* Sharma, Rakesh: “What Is Ethereum‘s „Difficulty Bomb“?”, Invesopedia, Aug 10, 2018: https://www.investopedia.com/news/what-ethereums-difficulty-bomb/
+* Toffler, A.: ”The rise of the prosumer: The third wave,” New York: Bantam Books. 1984
+* Veblen, T.: “Why is Economics Not an Evolutionary Science,” The Quarterly Journal of Economics, 12., 1898
+* Virtanen, Akseli; Bryan, Dick; Lee, Benjamin; Wosnitzer, Robert: “Economics Back in Cryptoeconomics,” Sep 11 2018, retrieved from: https://medium.com/econaut/economics-back-into-cryptoeconomics-20471f5ceeea
+* Voshmgir, Shermin: “Disrupting governance with blockchains and smart contracts”, Journal for Strategic Change, Special Issue: The Future of Money and Further Applications of the Blockchain, Volume 26, Issue 5, September 2017, Pages 499-509.
+* Walch, Angela: “The Bitcoin Blockchain as Financial Market Infrastructure: A Consideration of Operational Risk.” New York University Journal of Legislation and Public Policy, 18: 837. 2015
+* Walch, Angela: “In Code (Rs) We Trust: Software Developers as Fiduciaries in Public Blockchains,” 2019
+* Werbach, Kevin. 2018. “Trust, but verify: Why the blockchain needs the law.” Berkeley Tech. LJ, 33: 487
+* Weber Max, 1948, Essays in Sociology, translated, edited and with an introduction by H. H. Gerth and C. W. Mills. London: Routledge and Kegan Paul.
+* Weber Max, 1978/1922, Economy and Society, edited by Guenther Roth and Claus Wittich. Berkeley: University of California Press.
+* Walton H. Hamilton (1919). „The Institutional Approach to Economic Theory,“ American Economic Review, 9(1), Supplement, pp. 309–18. Reprinted in R. Albelda, C. Gunn, and W. Waller (1987), Alternatives to Economic Orthodoxy: A Reader in Political Economy, pp. 204-12.
+* Wiener, Norbert: ”Cybernetics or Control and Communication in the Animal and the Machine,” Vol. 25, MIT press,1965.
+* Williamson, Oliver: “The Economics of Organization: The Transaction Cost Approach,” The American Journal of Sociology, 87(3). 1981
+* Wuisman, Iris; Mannan, Morshed; De Filippi, Primavera; Wray, Christopher; Rae-Looi, Vienna; Cubillos Vélez, Angela; Orgad, Liav: “Now the Code Runs Itself: On-Chain and Off-Chain Governance of Blockchain Technologies” Topoi, An International Review of Philosophy, ISSN 0167-7411. Topoi DOI 10.1007/s11245-018-9626-5, pp 1–11, 2018
+* Zargham, Michael: “The age of networks and the rebirth of cybernetics,” Web3 Summit 2019, Sep 13, 2019, https://www.youtube.com/watch?v=IyNvoYuSFII&t=369s
+* Zargham, Michael; Shorish,Jamsheed; Paruch, Krzysztof: "From Curved Bonding to Configuration Spaces," Research Institute for Cryptoeconomics, working paper series, retrieved from: https://epub.wu.ac.at/7385/1/zargham_shorish_paruch.pdf
+* Aragon: https://aragon.org/
+* Bitnation: https://tse.bitnation.co/
+* Colony: https://colony.io/
+* Commonstack: https://commonsstack.org/
+* DAOStack: https://daostack.io/
+* MolochDAO: https://www.molochdao.com/
+
